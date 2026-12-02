@@ -1,0 +1,254 @@
+[
+ {
+  "id": "hook",
+  "vo": "Guess what one long weekend costs.",
+  "accent": [
+   "Guess",
+   "costs."
+  ],
+  "lead": 0.08,
+  "tail": 0.2,
+  "enter": "none",
+  "cues": [
+   {
+    "name": "q",
+    "word": "Guess",
+    "offset": -0.05,
+    "sfx": "pop"
+   },
+   {
+    "name": "tag",
+    "word": "costs.",
+    "offset": -0.1,
+    "sfx": "impact"
+   }
+  ]
+ },
+ {
+  "id": "count",
+  "vo": "Take a guess. Three, two, one.",
+  "accent": [
+   "Three,",
+   "two,",
+   "one."
+  ],
+  "lead": 0.1,
+  "tail": 0.2,
+  "enter": "whip",
+  "caption": false,
+  "cues": [
+   {
+    "name": "g1",
+    "word": "Take",
+    "offset": 0,
+    "sfx": "pop2"
+   },
+   {
+    "name": "g2",
+    "word": "a",
+    "offset": 0.08,
+    "sfx": "pop2"
+   },
+   {
+    "name": "g3",
+    "word": "guess.",
+    "offset": 0.05,
+    "sfx": "pop2"
+   },
+   {
+    "name": "c3",
+    "word": "Three,",
+    "offset": -0.05,
+    "sfx": "tick"
+   },
+   {
+    "name": "c2",
+    "word": "two,",
+    "offset": -0.05,
+    "sfx": "tick"
+   },
+   {
+    "name": "c1",
+    "word": "one.",
+    "offset": -0.05,
+    "sfx": "tick"
+   }
+  ]
+ },
+ {
+  "id": "answer",
+  "vo": "\u20ac635 per person.",
+  "say": "Six hundred thirty-five euros per person.",
+  "accent": [
+   "\u20ac635"
+  ],
+  "lead": 0.08,
+  "tail": 0.3,
+  "enter": "zoom",
+  "caption": false,
+  "cues": [
+   {
+    "name": "print",
+    "t": 0.0,
+    "sfx": "slide"
+   },
+   {
+    "name": "land",
+    "word": "\u20ac635",
+    "offset": 0.35,
+    "sfx": "impact"
+   },
+   {
+    "name": "stamp",
+    "word": "person.",
+    "offset": -0.05,
+    "sfx": "stamp"
+   }
+  ]
+ },
+ {
+  "id": "when",
+  "vo": "For the December 8 long weekend. In Italy, last year.",
+  "say": "For the December eighth long weekend. In Italy, last year.",
+  "accent": [
+   "December",
+   "8"
+  ],
+  "lead": 0.1,
+  "tail": 0.2,
+  "enter": "whip",
+  "cues": [
+   {
+    "name": "cal",
+    "t": 0.0
+   },
+   {
+    "name": "ring",
+    "word": "8",
+    "offset": -0.05,
+    "sfx": "ding"
+   },
+   {
+    "name": "src",
+    "word": "Italy,",
+    "offset": 0,
+    "sfx": "pop",
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "people",
+  "vo": "13.9 million Italians went away.",
+  "say": "Thirteen point nine million Italians went away.",
+  "accent": [
+   "13.9",
+   "million"
+  ],
+  "lead": 0.1,
+  "tail": 0.2,
+  "enter": "zoom",
+  "cues": [
+   {
+    "name": "train",
+    "t": 0.0,
+    "sfx": "whoosh_s"
+   },
+   {
+    "name": "num",
+    "word": "million",
+    "offset": -0.1,
+    "sfx": "impact"
+   }
+  ]
+ },
+ {
+  "id": "day",
+  "vo": "4.2 days. About \u20ac150 a day.",
+  "say": "Four point two days. About a hundred and fifty euros a day.",
+  "accent": [
+   "4.2",
+   "\u20ac150"
+  ],
+  "lead": 0.1,
+  "tail": 0.25,
+  "enter": "whip",
+  "cues": [
+   {
+    "name": "days",
+    "word": "days.",
+    "offset": -0.25,
+    "sfx": "pop"
+   },
+   {
+    "name": "coins",
+    "word": "\u20ac150",
+    "offset": -0.1,
+    "sfx": "coins"
+   }
+  ]
+ },
+ {
+  "id": "altrove",
+  "vo": "Altrove puts the whole trip in one place, with the full total from the start.",
+  "accent": [
+   "one",
+   "place,",
+   "full",
+   "total"
+  ],
+  "lead": 0.1,
+  "tail": 0.25,
+  "enter": "zoom",
+  "cues": [
+   {
+    "name": "logo",
+    "t": 0.05,
+    "sfx": "sparkle"
+   },
+   {
+    "name": "card",
+    "word": "puts",
+    "offset": -0.1,
+    "sfx": "slide"
+   },
+   {
+    "name": "total",
+    "word": "total",
+    "offset": -0.05,
+    "sfx": "ding"
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "vo": "No more guessing. Altrove is coming soon.",
+  "accent": [
+   "guessing.",
+   "soon."
+  ],
+  "lead": 0.1,
+  "tail": 1.6,
+  "enter": "zoom",
+  "cues": [
+   {
+    "name": "x",
+    "word": "guessing.",
+    "offset": -0.1,
+    "sfx": "stamp"
+   },
+   {
+    "name": "soon",
+    "word": "soon.",
+    "offset": -0.1,
+    "sfx": "sparkle"
+   },
+   {
+    "name": "handle",
+    "word": "soon.",
+    "offset": 0.4,
+    "sfx": "pop"
+   }
+  ]
+ }
+]
