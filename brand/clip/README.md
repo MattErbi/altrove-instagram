@@ -10,7 +10,7 @@ Qui Matteo carica clip vere, girate da lui o comunque con il diritto di usarle. 
 
 ## Che clip servono
 
-- Verticali (9:16), 3–10 secondi l'una, girate in orizzontale no.
+- Verticali (9:16), non orizzontali, 3–10 secondi l'una.
 - Mano ferma o in movimento lento; luce buona.
 - Nessun volto riconoscibile di altre persone, nessun marchio in primo piano, nessuna targa.
 - Niente musica sotto (la mette l'agente).
