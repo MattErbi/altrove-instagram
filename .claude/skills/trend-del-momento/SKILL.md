@@ -15,11 +15,22 @@ Scegli tu i trend, in autonomia (lo ha chiesto Matteo il 9/12): non serve la sua
 
 ## Strumenti, in quest'ordine
 
-1. **Manifold** (se i suoi strumenti ci sono nella sessione): `find-reels-trends`, `find-tiktok-trends`, `find-instagram-hooks`, `analyze-viral-reel`. Poche chiamate, sempre sul tema viaggi.
-2. **Social Media Skills** (se le skill ci sono): leggi `trend-jacking` (come adattare un trend a un brand) e `viral-reverse-engineering` (perché un reel funziona); per scrivere usa `hook-writer` e `reels-script`. Leggi solo le parti che servono.
+1. **Manifold** (installato da Matteo il 9/12; se i suoi strumenti `mcp__manifold__*` ci sono nella sessione). Skill: `manifold:find-reels-trends`, `manifold:find-tiktok-trends`, `manifold:find-instagram-hooks`, `manifold:analyze-viral-reel`. Strumenti diretti, 1 credito a pagina:
+   - `instagram_search_posts`: post e reel di un hashtag (per esempio `#travelreels`, `#traveltips`, `#christmastravel`), `since: "week"`;
+   - `tiktok_search_videos`: video per parola chiave (per esempio "travel hack", "travel agency fees"), `since: "week"`, `sort: "popular"`;
+   - `reddit_search_posts`: dubbi veri di chi viaggia.
+
+   **Crediti**: Manifold ha crediti gratuiti limitati (249 il 9/12) e li scala da solo, senza chiedere conferma. Regole:
+   - al massimo **15 crediti a giro**;
+   - metti sempre `max_credits` (di solito 1);
+   - se non sai quanto costa uno strumento, prima `dry_run: true`, che è gratis;
+   - scrivi nel report quanti crediti restano (`meta.credits_remaining`);
+   - se Manifold risponde InsufficientCredits o SpendCapReached, smetti di usarlo e passa al web. Mai comprare crediti.
+2. **Social Media Skills** (installato da Matteo il 9/12; skill `social-media-skills:*`): leggi `trend-jacking` (come adattare un trend a un brand) e `viral-reverse-engineering` (perché un reel funziona); per scrivere usa `hook-writer` e `reels-script`; per le feste `seasonal-and-moment-marketing`. Leggi solo le parti che servono. Queste skill parlano di WoopSocial e di altri strumenti: tu pubblichi solo con Buffer, come dicono le tue istruzioni.
 3. **Sempre**: WebSearch e WebFetch.
 
 Niente piani a pagamento: se uno strumento chiede di pagare, lascialo stare.
+Nel report, alla riga "Trend", scrivi anche quali strumenti hai usato (Manifold, Social Media Skills o solo il web).
 
 ## Dove cercare
 
