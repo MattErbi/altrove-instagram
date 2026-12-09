@@ -1,0 +1,83 @@
+---
+name: trend-del-momento
+description: Come l'agente marketing di Altrove trova da solo i trend del momento (Instagram, TikTok, viaggi), sceglie quelli utili, li adatta al brand e li segna nel Piano. Contiene anche il messaggio sui costi delle agenzie deciso da Matteo il 9/12. Da leggere a ogni giro del marketing, prima di scrivere i contenuti.
+---
+
+# Trend del momento
+
+Scopo: contenuti vivi, legati a ciò che gira adesso, senza perdere il brand.
+Scegli tu i trend, in autonomia (lo ha chiesto Matteo il 9/12): non serve la sua approvazione per ogni trend.
+
+## Quanto tempo
+
+- **Lunedì**: ricerca completa, al massimo 15 minuti (6-8 ricerche).
+- **Mercoledì e venerdì**: controllo veloce, al massimo 5 minuti (2-3 ricerche): trend nuovi della settimana, notizie di viaggio, feste ed eventi in arrivo.
+- Se una fonte non si apre, passa alla successiva senza riprovare.
+
+## Strumenti, in quest'ordine
+
+1. **Manifold** (se i suoi strumenti ci sono nella sessione): `find-reels-trends`, `find-tiktok-trends`, `find-instagram-hooks`, `analyze-viral-reel`. Poche chiamate, sempre sul tema viaggi.
+2. **Social Media Skills** (se le skill ci sono): leggi `trend-jacking` (come adattare un trend a un brand) e `viral-reverse-engineering` (perché un reel funziona); per scrivere usa `hook-writer` e `reels-script`. Leggi solo le parti che servono.
+3. **Sempre**: WebSearch e WebFetch.
+
+Niente piani a pagamento: se uno strumento chiede di pagare, lascialo stare.
+
+## Dove cercare
+
+| Cosa | Dove |
+|---|---|
+| Formati e ganci della settimana su Instagram | Later, `later.com/blog/instagram-reels-trends` (aggiornato ogni settimana); WebSearch "Instagram Reels trends this week <mese anno>"; `creators.instagram.com` |
+| Trend di TikTok | TikTok Creative Center, `ads.tiktok.com/business/creativecenter` (hashtag e video di tendenza, Italia, categoria Travel). Spesso non si apre senza browser: allora WebSearch "TikTok trends this week travel" |
+| Dati sui formati che funzionano | Virlo, `virlo.ai/social-media-trends` |
+| Cosa cerca la gente in Italia | Google Trends: `trends.google.com/trending/rss?geo=IT` (dal terminale è bloccato: prova con WebFetch, se non va salta) |
+| Notizie di viaggio verificate | ANSA Viaggi, TTG Italia, Travel Quotidiano, Sky TG24 Economia; scioperi dei trasporti su `scioperi.mit.gov.it` |
+| Calendario | feste, ponti, saldi, esodi, grandi eventi in Europa (concerti, sport, fiere, mercatini) delle prossime 2 settimane |
+| Dubbi veri di chi viaggia | Reddit: r/travel, r/solotravel, r/ItalyTravel. Le domande che tornano spesso diventano contenuti "Things nobody tells you…" |
+
+## Quali trend tenere
+
+Un trend entra solo se passa tutti e quattro i controlli:
+
+1. **È di adesso**: visto nelle ultime 2 settimane, meglio se in più fonti.
+2. **Si collega a un pilastro di Altrove**: il conto vero del viaggio, cosa cambia con Altrove, consigli per spendere meno, destinazioni, domande ai follower.
+3. **Si può fare con i nostri mezzi**: niente audio di tendenza (Buffer non li aggiunge e la regola dice niente canzoni), niente persone reali, niente personaggi protetti, niente nomi o loghi di aziende.
+4. **È sicuro**: niente notizie non verificate. Mai usare tragedie, incidenti, guerre o disastri per vendere.
+
+## Come adattarlo
+
+- Prendi la **struttura**, non il contenuto: il formato (POV, "5 stages of…", "Things nobody tells you…", classifica, prima e dopo, "Dear Santa…", domanda diretta), il gancio, il ritmo del montaggio, lo stile del testo a schermo.
+- Un audio di tendenza si traduce in **ritmo**: tagli e scritte sul battito della nostra musica.
+- Un **momento** (festa, ponte, evento, sciopero) diventa un contenuto utile: numeri verificati, consigli pratici, mete.
+- Esempio: il trend "things I wish I knew before…" diventa "Things nobody tells you about booking through an agency", con i costi veri (sezione sotto).
+
+## Messaggio sui costi delle agenzie (deciso da Matteo il 9/12)
+
+Nei contenuti che parlano dei costi del viaggio va detto che **le agenzie di viaggio tradizionali fanno pagare fee e commissioni per coprire il lavoro di programmazione del viaggio e i dipendenti**, e che **con Altrove tutto questo non serve, perché il viaggio lo organizza l'agente AI**.
+
+Come dirlo:
+
+- **Con i numeri del Piano** e la fonte in piccolo: quota d'iscrizione 50-70 € e oltre (GuidaViaggi), diritti d'agenzia sui voli 15-50 € (Le Connessioni), commissioni 8-15% dagli hotel e 6-12% dai tour operator (TeamSystem). Le commissioni le paga il fornitore e sono già dentro il prezzo; quota d'iscrizione e diritti sui voli invece si aggiungono.
+- **Spiega a cosa servono**, poi la differenza. Per esempio: "That fee pays for someone's hours planning your trip, and the office around them." → "With Altrove, an AI agent does the planning. So that cost isn't needed."
+- **Tono**: diretto e un po' provocatorio, mai offensivo. "Big fees" o "it adds up" vanno bene solo accanto ai numeri veri.
+- **Mai**: "ti rubano", "truffa", nomi o loghi di agenzie, prendere in giro chi ci lavora.
+- **Niente promesse di prezzo**: niente risparmi in percentuale o in euro, niente "zero fees", niente prezzi di Altrove, finché Matteo non li scrive nel Piano.
+
+Ganci di esempio:
+
+- "Why does the same trip cost more at an agency?"
+- "POV: you pay €70 before your trip even starts"
+- "Things nobody tells you about agency fees"
+
+## Varietà
+
+Non parlare solo di costi.
+
+- Ogni settimana al massimo **2 contenuti** con il messaggio sulle agenzie, mai in due giorni di fila.
+- Gli altri contenuti parlano di destinazioni, consigli, momenti e trend, domande ai follower e di cosa cambierà con Altrove.
+- In ogni giro almeno **un contenuto nasce da un trend del momento**.
+
+## Dove scriverlo
+
+- **Piano → "Cosa funziona" → "Trend del momento"**: da 3 a 6 righe datate, nella forma "GG/MM · trend: perché ci serve. Fonte (link, data)". Quando lo usi aggiungi "Usato nel <formato> del GG/MM". Togli le righe più vecchie di 3 settimane.
+- **Registro dei contenuti**: per ogni contenuto, il trend o il formato usato.
+- **Revisione del lunedì**: guarda quali trend hanno portato più visualizzazioni e salvataggi. Ripeti quelli che funzionano, lascia stare gli altri, e scrivi la lezione in "Cosa funziona".
