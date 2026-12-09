@@ -60,6 +60,19 @@ Un trend entra solo se passa tutti e quattro i controlli:
 - Un **momento** (festa, ponte, evento, sciopero) diventa un contenuto utile: numeri verificati, consigli pratici, mete.
 - Esempio: il trend "things I wish I knew before…" diventa "Things nobody tells you about booking through an agency", con i costi veri (sezione sotto).
 
+### Esempio di Matteo (9/12): il riepilogo di fine anno stile "Wrapped"
+
+Matteo ha indicato questo come esempio di trend del momento: a dicembre tutti condividono il proprio riepilogo dell'anno (musica, foto, sport) a schede colorate con classifiche e numeri, e tanti brand ne fanno la loro versione. Cerca trend di questo tipo, cioè momenti di cui parlano tutti adesso, non solo i formati dei reel.
+
+Come adattarlo ad Altrove:
+- **Formato**: carosello o reel a schede, una statistica o una classifica per scheda ("Top destination", "Most opened tabs", "Biggest travel regret"), chiusura con "Coming soon".
+- **Titolo**: usa la parola "wrapped" come parola comune ("Your 2026 travel, wrapped"). Niente nome, logo, colori (verde e nero) o grafica dell'app che l'ha reso famoso: usa i colori e i font di Altrove.
+- **Numeri**: non abbiamo dati dei clienti, quindi niente statistiche personali inventate. Tre strade:
+  1. "Italy's 2026 travel, wrapped": solo numeri veri, con la fonte, presi dalla tabella "Numeri verificati" del Piano;
+  2. versione ironica, senza numeri ("Top genre: 'I'll book it tomorrow'");
+  3. domanda ai follower: "Drop your 2026 travel wrapped: top trip, worst booking mistake".
+- **Quando**: ha senso finché se ne parla, in pratica fino a fine anno. Da gennaio non usarlo più.
+
 ## Messaggio sui costi delle agenzie (deciso da Matteo il 9/12)
 
 Nei contenuti che parlano dei costi del viaggio va detto che **le agenzie di viaggio tradizionali fanno pagare fee e commissioni per coprire il lavoro di programmazione del viaggio e i dipendenti**, e che **con Altrove tutto questo non serve, perché il viaggio lo organizza l'agente AI**.
