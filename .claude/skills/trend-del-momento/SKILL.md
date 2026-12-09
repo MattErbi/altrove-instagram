@@ -10,8 +10,7 @@ Scegli tu i trend, in autonomia (lo ha chiesto Matteo il 9/12): non serve la sua
 
 ## Quanto tempo
 
-- **Lunedì**: ricerca completa, al massimo 15 minuti (6-8 ricerche).
-- **Mercoledì e venerdì**: controllo veloce, al massimo 5 minuti (2-3 ricerche): trend nuovi della settimana, notizie di viaggio, feste ed eventi in arrivo.
+- **Ogni mercoledì** (l'unico giro della settimana, deciso da Matteo il 9/12): ricerca completa, al massimo 15 minuti (6-8 ricerche), pensando a tutti i 7 giorni che copri, da mercoledì al martedì dopo: trend della settimana, notizie di viaggio, feste, ponti ed eventi di quei giorni.
 - Se una fonte non si apre, passa alla successiva senza riprovare.
 
 ## Strumenti, in quest'ordine
@@ -74,10 +73,10 @@ Non parlare solo di costi.
 
 - Ogni settimana al massimo **2 contenuti** con il messaggio sulle agenzie, mai in due giorni di fila.
 - Gli altri contenuti parlano di destinazioni, consigli, momenti e trend, domande ai follower e di cosa cambierà con Altrove.
-- In ogni giro almeno **un contenuto nasce da un trend del momento**.
+- In ogni giro almeno **2 dei 7 contenuti nascono da un trend del momento**.
 
 ## Dove scriverlo
 
 - **Piano → "Cosa funziona" → "Trend del momento"**: da 3 a 6 righe datate, nella forma "GG/MM · trend: perché ci serve. Fonte (link, data)". Quando lo usi aggiungi "Usato nel <formato> del GG/MM". Togli le righe più vecchie di 3 settimane.
 - **Registro dei contenuti**: per ogni contenuto, il trend o il formato usato.
-- **Revisione del lunedì**: guarda quali trend hanno portato più visualizzazioni e salvataggi. Ripeti quelli che funzionano, lascia stare gli altri, e scrivi la lezione in "Cosa funziona".
+- **Revisione del mercoledì** (prima di scrivere i contenuti nuovi): guarda quali trend hanno portato più visualizzazioni e salvataggi. Ripeti quelli che funzionano, lascia stare gli altri, e scrivi la lezione in "Cosa funziona".
